@@ -1,0 +1,52 @@
+[
+  {
+    "id": "im-hungry-week-1",
+    "title": "I'm Hungry!",
+    "weekLabel": "Week 1",
+    "description": "词汇重点：ice cream/carrot(s)/sausage(s)/cake(s)/chip(s)。句型重点：I like... / I don't like... / Where food comes from?",
+    "image": "assets/themes/im-hungry/poster.png",
+    "fallbackImage": "assets/themes/im-hungry/poster-placeholder.svg",
+    "words": [
+      "ice cream",
+      "ice creams",
+      "carrot",
+      "carrots",
+      "sausage",
+      "sausages",
+      "cake",
+      "cakes",
+      "chip",
+      "chips"
+    ],
+    "sentences": [
+      "I like ice cream.",
+      "I like cake.",
+      "I don't like carrots.",
+      "I don't like sausages.",
+      "Where food comes from?",
+      "Eggs come from a chicken.",
+      "Carrots come from the ground.",
+      "Apples come from a tree.",
+      "Milk comes from a cow."
+    ],
+    "hotspots": [
+      { "text": "ice cream", "x": 14, "y": 16 },
+      { "text": "ice creams", "x": 35, "y": 16 },
+      { "text": "carrot", "x": 14, "y": 34 },
+      { "text": "carrots", "x": 35, "y": 34 },
+      { "text": "sausage", "x": 14, "y": 51 },
+      { "text": "sausages", "x": 35, "y": 51 },
+      { "text": "cake", "x": 14, "y": 69 },
+      { "text": "cakes", "x": 35, "y": 69 },
+      { "text": "chip", "x": 14, "y": 87 },
+      { "text": "chips", "x": 35, "y": 87 },
+      { "text": "I like ice cream.", "x": 67, "y": 13 },
+      { "text": "I don't like carrots.", "x": 88, "y": 13 },
+      { "text": "Where food comes from?", "x": 70, "y": 31 },
+      { "text": "Eggs come from a chicken.", "x": 71, "y": 43 },
+      { "text": "Carrots come from the ground.", "x": 71, "y": 57 },
+      { "text": "Apples come from a tree.", "x": 71, "y": 76 },
+      { "text": "Milk comes from a cow.", "x": 71, "y": 90 }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900' role='img' aria-label='chip'>
+  <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#e7f8c4'/><stop offset='100%' stop-color='#fff3b1'/></linearGradient></defs>
+  <rect width='1200' height='900' rx='56' fill='url(#bg)'/>
+  <text x='600' y='118' text-anchor='middle' font-size='72' font-family='Baloo, Comic Sans MS, sans-serif' fill='#173b5d'>chip</text>
+  <g transform='translate(600 500)'>
+    <ellipse cx='0' cy='190' rx='260' ry='36' fill='#7aa9cc' opacity='0.2'/>
+    <path d='M-250 0 C-200 -170 200 -170 250 0 C200 180 -200 180 -250 0 Z' fill='#ffd66b' stroke='#d0941e' stroke-width='10'/>
+    <circle cx='-70' cy='-30' r='10' fill='#2b2b2b'/><circle cx='70' cy='-30' r='10' fill='#2b2b2b'/>
+    <path d='M-45 30 Q0 65 45 30' fill='none' stroke='#2b2b2b' stroke-width='8' stroke-linecap='round'/>
+  </g>
+</svg>

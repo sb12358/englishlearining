@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900' role='img' aria-label='carrot'>
+  <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#fff5bc'/><stop offset='100%' stop-color='#dcf5cd'/></linearGradient></defs>
+  <rect width='1200' height='900' rx='56' fill='url(#bg)'/>
+  <text x='600' y='118' text-anchor='middle' font-size='72' font-family='Baloo, Comic Sans MS, sans-serif' fill='#173b5d'>carrot</text>
+  <g transform='translate(600 500) rotate(14)'>
+    <path d='M0 -210 C78 -130 96 80 0 280 C-96 80 -78 -130 0 -210 Z' fill='#ff9c2d' stroke='#c46c00' stroke-width='10'/>
+    <path d='M0 -230 C-44 -300 -30 -360 20 -410' fill='none' stroke='#49a655' stroke-width='20' stroke-linecap='round'/>
+    <path d='M0 -230 C40 -290 80 -340 100 -400' fill='none' stroke='#49a655' stroke-width='20' stroke-linecap='round'/>
+    <circle cx='-34' cy='-40' r='11'/><circle cx='34' cy='-40' r='11'/><path d='M-20 10 Q0 28 20 10' fill='none' stroke='#2b2b2b' stroke-width='8'/>
+  </g>
+</svg>

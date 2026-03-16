@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900' role='img' aria-label='ice creams'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#ffe0ef'/><stop offset='100%' stop-color='#fff5bb'/></linearGradient>
+    <linearGradient id='cone' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#efbb7f'/><stop offset='100%' stop-color='#c5864c'/></linearGradient>
+  </defs>
+  <rect width='1200' height='900' rx='56' fill='url(#bg)'/>
+  <text x='600' y='118' text-anchor='middle' font-size='72' font-family='Baloo, Comic Sans MS, sans-serif' fill='#173b5d'>ice creams</text>
+  <g transform='translate(220 520) scale(0.8)'><polygon points='0,230 -90,20 90,20' fill='url(#cone)' stroke='#8a5a2a' stroke-width='10'/><path d='M-100 20 C-118 -70 118 -70 100 20 Z' fill='#ffc7dd' stroke='#b75a80' stroke-width='10'/><circle cx='-35' cy='-18' r='9'/><circle cx='35' cy='-18' r='9'/><path d='M-22 14 Q0 32 22 14' fill='none' stroke='#2b2b2b' stroke-width='7'/></g>
+  <g transform='translate(600 500) scale(1)'><polygon points='0,230 -90,20 90,20' fill='url(#cone)' stroke='#8a5a2a' stroke-width='10'/><path d='M-100 20 C-118 -70 118 -70 100 20 Z' fill='#fff3c7' stroke='#c19252' stroke-width='10'/><circle cx='-35' cy='-18' r='9'/><circle cx='35' cy='-18' r='9'/><path d='M-22 14 Q0 32 22 14' fill='none' stroke='#2b2b2b' stroke-width='7'/></g>
+  <g transform='translate(980 520) scale(0.8)'><polygon points='0,230 -90,20 90,20' fill='url(#cone)' stroke='#8a5a2a' stroke-width='10'/><path d='M-100 20 C-118 -70 118 -70 100 20 Z' fill='#d8f8d2' stroke='#5c9b53' stroke-width='10'/><circle cx='-35' cy='-18' r='9'/><circle cx='35' cy='-18' r='9'/><path d='M-22 14 Q0 32 22 14' fill='none' stroke='#2b2b2b' stroke-width='7'/></g>
+</svg>

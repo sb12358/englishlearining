@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900' role='img' aria-label='chips'>
+  <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#fff0b3'/><stop offset='100%' stop-color='#ffd7a6'/></linearGradient></defs>
+  <rect width='1200' height='900' rx='56' fill='url(#bg)'/>
+  <text x='600' y='118' text-anchor='middle' font-size='72' font-family='Baloo, Comic Sans MS, sans-serif' fill='#173b5d'>chips</text>
+  <g fill='#ffd66b' stroke='#d0941e' stroke-width='10'>
+    <path d='M170 420 C210 290 370 300 410 420 C370 560 210 560 170 420 Z'/>
+    <path d='M390 330 C430 210 590 220 630 330 C590 470 430 470 390 330 Z'/>
+    <path d='M610 420 C650 300 810 310 850 420 C810 560 650 560 610 420 Z'/>
+    <path d='M290 620 C330 500 490 510 530 620 C490 760 330 760 290 620 Z'/>
+    <path d='M540 620 C580 500 740 510 780 620 C740 760 580 760 540 620 Z'/>
+  </g>
+</svg>

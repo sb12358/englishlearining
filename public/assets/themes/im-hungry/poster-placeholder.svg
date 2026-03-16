@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="768" viewBox="0 0 1400 768" role="img" aria-labelledby="title desc">
+  <title id="title">I'm Hungry poster placeholder</title>
+  <desc id="desc">Replace this file with your cartoon image named poster.png in the same folder.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b7ecff"/>
+      <stop offset="100%" stop-color="#fff5ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="768" fill="url(#bg)"/>
+  <rect x="80" y="100" width="1240" height="560" rx="28" fill="#ffffff" stroke="#333" stroke-width="4"/>
+  <text x="700" y="220" text-anchor="middle" font-size="68" font-family="Comic Sans MS, Chalkboard, sans-serif" fill="#222">Kindergarten English Revision</text>
+  <text x="700" y="300" text-anchor="middle" font-size="82" font-family="Comic Sans MS, Chalkboard, sans-serif" fill="#1f5ca8">I'm Hungry!</text>
+  <text x="700" y="400" text-anchor="middle" font-size="38" font-family="Arial, sans-serif" fill="#444">Please put your approved cartoon image here:</text>
+  <text x="700" y="460" text-anchor="middle" font-size="34" font-family="monospace" fill="#111">public/assets/themes/im-hungry/poster.png</text>
+  <text x="700" y="560" text-anchor="middle" font-size="30" font-family="Arial, sans-serif" fill="#666">Speaker buttons will still work on the page.</text>
+</svg>

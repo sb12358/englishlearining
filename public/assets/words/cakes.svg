@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900' role='img' aria-label='cakes'>
+  <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#ffd8ef'/><stop offset='100%' stop-color='#fff0ca'/></linearGradient></defs>
+  <rect width='1200' height='900' rx='56' fill='url(#bg)'/>
+  <text x='600' y='118' text-anchor='middle' font-size='72' font-family='Baloo, Comic Sans MS, sans-serif' fill='#173b5d'>cakes</text>
+  <g transform='translate(230 520) scale(0.72)'><rect x='-180' y='-60' width='360' height='160' rx='24' fill='#ffdea9' stroke='#be7a30' stroke-width='10'/><rect x='-180' y='6' width='360' height='42' fill='#ff9ebb'/></g>
+  <g transform='translate(600 500) scale(0.86)'><rect x='-180' y='-60' width='360' height='160' rx='24' fill='#ffdea9' stroke='#be7a30' stroke-width='10'/><rect x='-180' y='6' width='360' height='42' fill='#ff9ebb'/></g>
+  <g transform='translate(970 520) scale(0.72)'><rect x='-180' y='-60' width='360' height='160' rx='24' fill='#ffdea9' stroke='#be7a30' stroke-width='10'/><rect x='-180' y='6' width='360' height='42' fill='#ff9ebb'/></g>
+</svg>

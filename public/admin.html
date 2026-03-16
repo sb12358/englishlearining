@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>管理员后台 - 幼儿园英语点读</title>
+    <link rel="stylesheet" href="styles.css?v=20260315-15" />
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <h1>管理员后台</h1>
+    </header>
+
+    <section id="loginPanel" class="panel auth-panel">
+      <h2>管理员登录</h2>
+      <form id="loginForm" class="auth-form">
+        <label for="loginUsername">账号</label>
+        <input id="loginUsername" type="text" autocomplete="username" required />
+
+        <label for="loginPassword">密码</label>
+        <input id="loginPassword" type="password" autocomplete="current-password" required />
+
+        <button type="submit" class="accent-btn">登录</button>
+      </form>
+      <p id="loginStatus" class="tip"></p>
+    </section>
+
+    <div id="adminApp" hidden>
+      <section class="panel controls">
+        <label id="uploadImageLabel" class="upload-btn" for="weeklyImageInput">上传新图片</label>
+        <input id="weeklyImageInput" type="file" accept="image/*" />
+
+        <button id="toggleEditBtn" type="button" class="ghost-btn">进入编辑点读块</button>
+        <button id="saveLessonBtn" type="button" class="accent-btn">保存复习卡</button>
+        <button id="undoLastPointBtn" type="button" class="ghost-btn">清空上一个点读块</button>
+        <button id="clearPointsBtn" type="button" class="ghost-btn">清空当前点读块</button>
+        <button id="newDraftBtn" type="button" class="ghost-btn">新建空白草稿</button>
+
+        <label for="voiceSelect">音色</label>
+        <select id="voiceSelect"></select>
+        <label for="speechRate">语速</label>
+        <input id="speechRate" type="range" min="0.7" max="1.2" step="0.05" value="0.9" />
+        <span id="speechRateValue">0.90x</span>
+        <button id="stopSpeech" type="button" class="ghost-btn">停止朗读</button>
+        <button id="logoutBtn" type="button" class="danger-btn">退出登录</button>
+        <span id="settingsStatus" class="tip settings-tip"></span>
+      </section>
+
+      <main class="layout">
+        <section class="panel poster-panel">
+          <h2 id="modeText">当前模式：点读模式（点击点读区域朗读）</h2>
+          <p class="tip" id="currentLessonText">当前：未保存草稿</p>
+          <p class="tip">编辑模式下，在图片上拖拽框选区域并输入英文单词/句子即可添加点读块。编辑模式双击点读块可删除。</p>
+
+          <div class="poster-wrap" id="posterWrap">
+            <img id="themePoster" alt="本周英语复习图" />
+            <div id="hotspotsLayer" class="hotspots-layer"></div>
+          </div>
+        </section>
+
+        <section class="panel list-panel">
+          <h2>已保存复习卡</h2>
+
+          <div id="lessonList" class="lesson-list"></div>
+        </section>
+      </main>
+
+      <section class="panel video-manage-panel">
+        <h2>英文视频管理</h2>
+        <p class="tip">支持粘贴 B 站链接，或直接粘贴 iframe 嵌入代码。</p>
+        <div class="video-manage-grid">
+          <form id="videoForm" class="mini-form">
+            <h3>新增视频</h3>
+            <label for="videoTitleInput">视频标题（可选）</label>
+            <input id="videoTitleInput" type="text" placeholder="例如：交通工具英文儿歌" />
+            <label for="videoUrlInput">视频链接或 iframe 代码（Bilibili）</label>
+            <input id="videoUrlInput" type="text" required placeholder="粘贴 B 站链接或 iframe 嵌入代码" />
+            <div class="video-form-actions">
+              <button id="videoTestBtn" type="button" class="ghost-btn">测试播放</button>
+              <button id="videoSaveBtn" type="submit" class="accent-btn">保存视频</button>
+            </div>
+            <p id="videoFormStatus" class="tip"></p>
+          </form>
+
+          <div class="mini-form video-preview-box">
+            <h3>播放测试</h3>
+            <p id="videoPreviewTitle" class="tip">请先输入链接并点击“测试播放”。</p>
+            <div class="video-frame-wrap">
+              <iframe
+                id="videoPreviewFrame"
+                title="视频测试预览"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <a id="videoPreviewOpen" class="lesson-btn" href="#" target="_blank" rel="noopener noreferrer">新窗口打开原视频</a>
+          </div>
+
+          <div class="mini-form admin-videos-box">
+            <h3>已保存视频</h3>
+            <div id="videoListAdmin" class="admin-videos-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="cn-voice-dock" aria-label="中文说词点读">
+        <div class="cn-voice-box">
+          <h3>中文转英文朗读</h3>
+          <div class="cn-voice-actions">
+            <input id="cnManualInput" class="cn-voice-input" type="text" placeholder="也可以手动输入中文，例如：苹果" />
+            <button id="cnManualBtn" type="button" class="ghost-btn">转换并朗读</button>
+          </div>
+          <p id="cnSpeakStatus" class="tip">输入中文词语后点击“转换并朗读”。</p>
+          <p id="cnSpeakResult" class="tip"></p>
+        </div>
+      </aside>
+
+      <section class="panel admin-manage-panel">
+        <h2>管理员账号管理</h2>
+        <div class="admin-manage-grid">
+          <form id="createAdminForm" class="mini-form">
+            <h3>新建管理员</h3>
+            <label for="createUsername">新账号</label>
+            <input id="createUsername" type="text" required />
+            <label for="createPassword">初始密码</label>
+            <input id="createPassword" type="password" required />
+            <button type="submit" class="accent-btn">创建管理员</button>
+            <p id="createStatus" class="tip"></p>
+          </form>
+
+          <form id="changePwdForm" class="mini-form">
+            <h3>修改管理员密码</h3>
+            <label for="changeUsername">管理员账号</label>
+            <select id="changeUsername"></select>
+            <label for="changePassword">新密码</label>
+            <input id="changePassword" type="password" required />
+            <button type="submit" class="accent-btn">修改密码</button>
+            <p id="changeStatus" class="tip"></p>
+          </form>
+
+          <div class="mini-form admin-users-box">
+            <h3>管理员列表</h3>
+            <div id="adminUsersList" class="admin-users-list"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="admin.js?v=20260315-11"></script>
+  </body>
+</html>

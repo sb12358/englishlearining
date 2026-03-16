@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="word image">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9ecff"/>
+      <stop offset="100%" stop-color="#f5f5f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="42" fill="url(#g)"/>
+  <circle cx="160" cy="128" r="84" fill="#ffffff" opacity="0.45"/>
+  <text x="160" y="168" text-anchor="middle" font-size="94">🎨</text>
+  <rect x="34" y="234" width="252" height="58" rx="14" fill="#ffffff" opacity="0.9"/>
+  <text x="160" y="272" text-anchor="middle" font-size="28" font-family="Arial, sans-serif" fill="#16314f">word image</text>
+</svg>

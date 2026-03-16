@@ -1,0 +1,20 @@
+{
+  "id": "week-x-topic",
+  "title": "Week Topic Title",
+  "weekLabel": "Week X",
+  "description": "Short description for this week.",
+  "image": "assets/themes/week-x/poster.png",
+  "fallbackImage": "assets/themes/week-x/poster-placeholder.svg",
+  "words": [
+    { "text": "word 1", "image": "assets/words/word-1.svg" },
+    { "text": "word 2", "image": "assets/words/word-2.svg" }
+  ],
+  "sentences": [
+    "Sentence 1.",
+    "Sentence 2."
+  ],
+  "hotspots": [
+    { "text": "word 1", "x": 20, "y": 20 },
+    { "text": "Sentence 1.", "x": 70, "y": 65 }
+  ]
+}

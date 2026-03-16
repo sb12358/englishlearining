@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英语复习点读</title>
+    <link rel="stylesheet" href="styles.css?v=20260315-15" />
+  </head>
+  <body class="viewer-page">
+    <header class="site-header">
+      <h1>英语复习点读</h1>
+    </header>
+
+    <main class="viewer-mobile-shell">
+      <section class="panel poster-panel viewer-stage">
+        <h2 id="viewerTitle">请选择每周复习开始点读</h2>
+        <p class="tip">点击图片上的点读区域即可发音。</p>
+
+        <div class="poster-wrap">
+          <img id="themePoster" alt="复习图" />
+          <div id="hotspotsLayer" class="hotspots-layer"></div>
+        </div>
+      </section>
+
+      <section id="moduleCards" class="panel module-panel">
+        <h2>每周复习</h2>
+        <p class="tip">以列表方式选择每周复习内容，点击条目即可打开。</p>
+        <div id="lessonList" class="lesson-list"></div>
+      </section>
+
+      <section id="moduleTranslate" class="panel module-panel" hidden>
+        <div class="translate-kid-panel">
+          <h3>中文转英文朗读</h3>
+          <p class="tip">小朋友输入中文词语后，点大按钮就能听到英文发音。</p>
+          <div class="cn-voice-actions">
+            <input id="cnManualInput" class="cn-voice-input" type="text" placeholder="输入中文，例如：苹果" />
+            <button id="cnManualBtn" type="button" class="accent-btn kid-read-btn">
+              <span class="kid-read-main">点我朗读</span>
+              <span class="kid-read-sub">把中文变成英文</span>
+            </button>
+          </div>
+        </div>
+        <p id="cnSpeakStatus" class="tip">输入中文词语后点击“转换并朗读”。</p>
+        <p id="cnSpeakResult" class="tip"></p>
+      </section>
+
+      <section id="moduleVideo" class="panel module-panel" hidden>
+        <h3>英文视频</h3>
+        <p class="tip">上方播放器，下方列表选择视频，点击条目即可播放。</p>
+        <div class="video-module-grid">
+          <div class="video-player-card video-player-stage">
+            <div id="videoTitle" class="video-title">请选择视频</div>
+            <div class="video-frame-wrap">
+              <iframe
+                id="videoFrame"
+                title="英文视频播放"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p id="videoStatus" class="tip">选择视频后，点击下方列表里的“播放视频”。</p>
+          </div>
+
+          <div class="video-select-panel">
+            <div class="video-select-title">选择视频</div>
+            <div id="videoList" class="video-select-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="viewer-bottom-nav" aria-label="访客功能导航">
+      <button id="tabCards" type="button" class="viewer-tab is-active">每周复习</button>
+      <button id="tabVideo" type="button" class="viewer-tab">英文视频</button>
+      <button id="tabTranslate" type="button" class="viewer-tab">中英文朗读</button>
+    </nav>
+
+    <script src="viewer.js?v=20260315-15"></script>
+  </body>
+</html>

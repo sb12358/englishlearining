@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900' role='img' aria-label='sausages'>
+  <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#ffd2d2'/><stop offset='100%' stop-color='#fff0cc'/></linearGradient></defs>
+  <rect width='1200' height='900' rx='56' fill='url(#bg)'/>
+  <text x='600' y='118' text-anchor='middle' font-size='72' font-family='Baloo, Comic Sans MS, sans-serif' fill='#173b5d'>sausages</text>
+  <g fill='#d76a56' stroke='#8f3b2e' stroke-width='10'>
+    <rect x='220' y='250' width='760' height='130' rx='65'/>
+    <rect x='170' y='410' width='760' height='130' rx='65'/>
+    <rect x='220' y='570' width='760' height='130' rx='65'/>
+  </g>
+</svg>
